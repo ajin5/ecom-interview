@@ -1,5 +1,5 @@
 import Product from "../models/product.js"
-
+// create product
 export const products = async (req, res)=>{
    try{
      const {title, description} = req.body
@@ -22,6 +22,8 @@ export const products = async (req, res)=>{
 
 }
 
+// get all products
+
 export const getProducts = async (req, res)=>{
     try{
 
@@ -36,6 +38,8 @@ export const getProducts = async (req, res)=>{
     }
 
 }
+
+// get single product
 
 export const singleProduct = async(req, res)=>{
     const {id} = req.params
